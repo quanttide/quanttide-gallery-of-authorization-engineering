@@ -17,9 +17,9 @@
 
 | 成员 | 属于 | 角色 |
 |:--|:--|:--|
-| `iGuo` | 上面全部六个租户 | 默认所有者（owner） |
+| `iGuo` | `quanttide`、`quanttide-alliance`、`quanttide-tech`、`quanttide-founder` 四个 | 默认所有者（owner） |
 
-同一账号可以分属多条租户，角色在每个租户内各自成立。
+同一账号可以分属多条租户，角色在每个租户内各自成立。创始人不在实训基地（`quanttide-academy`）与课堂（`quanttide-class`）里。
 
 成员的归属按租户逐条记录，不能从一个租户推导出另一个：
 
